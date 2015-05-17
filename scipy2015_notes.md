@@ -7,6 +7,7 @@
 - [ ] Panorama images + notebook rework from paper [Josh]
 - [ ] Investigate simple blending algorithms [Josh]
 - [ ] Obtain aerial image of neighborhood with many pools [Steven]
+     How's this one?  http://a.abcnews.com/images/Technology/ht_google_pool_090325_main.jpg
 - [ ] Record air writing video [Stéfan]
 
 - Technique
