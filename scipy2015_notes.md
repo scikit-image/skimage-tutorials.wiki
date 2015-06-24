@@ -1,11 +1,11 @@
 # skimage tutorial scipy 2015
-- [ ] _check_env.py_ [Josh]
+- [x] _check_env.py_ [Josh]
 - [ ] Cheat sheet [Stéfan]
-- [ ] Reformat cheat sheet LaTeX [Josh]
-- [ ] Email Kristen to find out about breaks [Stéfan]
+- [x] Handout in LaTeX [Josh]
+- [x] Email Kristen to find out about breaks [Stéfan]
 - [ ] Work out timing schedule [Stéfan]
-- [ ] Panorama images + notebook rework from paper [Josh]
-- [ ] Investigate simple blending algorithms [Josh]
+- [x] Panorama images + notebook rework from paper [Josh]
+- [x] Investigate simple blending algorithms [Josh]
 - [ ] Obtain aerial image of neighborhood with many pools [Steven]
      -  How's this one?  http://a.abcnews.com/images/Technology/ht_google_pool_090325_main.jpg
 - [ ] Record air writing video [Stéfan]
