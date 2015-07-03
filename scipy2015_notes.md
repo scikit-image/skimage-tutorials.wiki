@@ -3,7 +3,7 @@
 - [ ] Cheat sheet [Stéfan]
 - [x] Handout in LaTeX [Josh]
 - [x] Email Kristen to find out about breaks [Stéfan]
-- [ ] Work out timing schedule [Stéfan]
+- [x] Work out timing schedule [Stéfan]
 - [x] Panorama images + notebook rework from paper [Josh]
 - [x] Investigate simple blending algorithms [Josh]
 - [ ] Obtain aerial image of neighborhood with many pools [Steven]
